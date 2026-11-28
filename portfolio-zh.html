@@ -9,7 +9,7 @@
   <!-- Hero mascot rest frame — the only mascot asset on the critical path (54KB).
        The other 48 rotation frames are fetched in the background after load. -->
   <link rel="preload" as="image" href="assets/mascot/f00.webp" type="image/webp">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500..600&family=Noto+Serif+SC:wght@500;600&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f4f4f5;
@@ -2084,6 +2084,13 @@
     .tool-embed.show-tip .live-tip { opacity: 1; }
     @media (prefers-reduced-motion: reduce) {
       .live-tip { transition: none; }
+    }
+    /* Display type: Fraunces for headings (editorial contrast against Inter
+       body copy). Kept last so it wins over per-section heading rules. */
+    :is(h1, h2, h3, .hero-title) {
+      font-family: "Fraunces", "Noto Serif SC", Georgia, serif !important;
+      font-weight: 560 !important;
+      letter-spacing: -0.02em !important;
     }
   </style>
 <style>@media(min-width:881px) and (max-width:1100px){.nav-shell .pill-nav{position:static;transform:none;}.nav-shell .top-actions{gap:6px;}.nav-shell .top-actions .btn{padding-inline:10px;}}</style>
