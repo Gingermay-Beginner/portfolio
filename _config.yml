@@ -1,0 +1,5 @@
+# GitHub Pages builds this repo with Jekyll. Keep repo-only docs off the
+# public site; they stay in the repo for development.
+exclude:
+  - CLAUDE.md
+  - README.md

@@ -15,3 +15,11 @@ portfolio-template-第四轮.html
 font-compare.html
 font-stencil.html
 _ab-schibsted.html
+
+# Internal notes, drafts and previews. This repo is public and GitHub Pages
+# serves every committed file, so keep these local only.
+页面与来源说明.md
+Archive/
+assets/Archive/
+microclaw-legacy.html
+*-preview.html
