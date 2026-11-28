@@ -9,7 +9,7 @@
   <!-- Hero mascot rest frame — the only mascot asset on the critical path (54KB).
        The other 48 rotation frames are fetched in the background after load. -->
   <link rel="preload" as="image" href="assets/mascot/f00.webp" type="image/webp">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..600,0..100,0..1&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f4f4f5;
@@ -2085,6 +2085,19 @@
     @media (prefers-reduced-motion: reduce) {
       .live-tip { transition: none; }
     }
+    /* Display type: Fraunces for headings (editorial contrast against Inter
+       body copy). Kept last so it wins over per-section heading rules. */
+    :is(h1, h2, h3, .hero-title) {
+      font-family: "Fraunces",  Georgia, serif !important;
+      font-weight: 560 !important;
+      letter-spacing: -0.02em !important;
+      /* Upright n/m/h: turn off Fraunces' leaning "wonky" letterforms. */
+      font-variation-settings: "WONK" 0, "SOFT" 0 !important;
+    }
+    /* …but keep the decorative ampersand, which only exists with WONK on. */
+    :is(h1, h2, h3, .hero-title) .amp {
+      font-variation-settings: "WONK" 1, "SOFT" 0 !important;
+    }
   </style>
 <style>@media(min-width:881px) and (max-width:1100px){.nav-shell .pill-nav{position:static;transform:none;}.nav-shell .top-actions{gap:6px;}.nav-shell .top-actions .btn{padding-inline:10px;}}</style>
 <link rel="stylesheet" href="portfolio-language.css?v=20261102-zh-headings">
@@ -2125,7 +2138,7 @@
           </div>
         </div>
 
-        <h1 id="hero-title" class="hero-title">Hi, I'm Bingnan.<br><span class="grad">Product Designer &amp; Builder.</span></h1>
+        <h1 id="hero-title" class="hero-title">Hi, I'm Bingnan.<br><span class="grad">Product Designer <span class="amp">&amp;</span> Builder.</span></h1>
 
         <div class="hero-grid">
           <div class="hero-lede">
