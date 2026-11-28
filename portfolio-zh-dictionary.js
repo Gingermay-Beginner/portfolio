@@ -502,7 +502,6 @@ window.portfolioZh = {
   "For agentic products, users need to see what the AI is doing, interrupt when needed, and recover a previous state without panic.": "在智能体产品中，用户需要看见 AI 正在做什么，必要时能够打断，并安心恢复到之前的状态。",
   "More work": "更多作品",
   "Other work": "其他作品",
-  "Placeholder — more case studies and experiments to drop in.": "预留位置，后续将补充更多案例与实验。",
   "Daily Water Intake prototype cover": "每日饮水量原型封面",
   "Daily Water Intake": "每日饮水量",
   "Gamification": "游戏化",
